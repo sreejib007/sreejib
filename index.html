@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sreejib Das — UI/UX Architect</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,300;0,700;0,900;1,300;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- SIDE DOTS -->
+<div class="sdots" id="sdots">
+  <button class="sd on" data-section="hero" aria-label="Go to Home"></button>
+  <button class="sd" data-section="about" aria-label="Go to About"></button>
+  <button class="sd" data-section="skills" aria-label="Go to Skills"></button>
+  <button class="sd" data-section="projects" aria-label="Go to Projects"></button>
+  <button class="sd" data-section="experience" aria-label="Go to Experience"></button>
+  <button class="sd" data-section="contact" aria-label="Go to Contact"></button>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Sreejib<span>.</span></div>
+  <div class="nav-links" id="navLinks">
+    <button class="nl on" data-section="hero">Home</button>
+    <button class="nl" data-section="about">About</button>
+    <button class="nl" data-section="skills">Skills</button>
+    <button class="nl" data-section="projects">Projects</button>
+    <button class="nl" data-section="experience">Experience</button>
+    <button class="nl" data-section="contact">Contact</button>
+  </div>
+  <div class="nav-r">
+    <div class="nav-avail"><div class="live"></div>Open to work</div>
+    <button class="nav-hire" data-section="contact">Hire Me</button>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">
+      <span class="icon-moon">🌙</span>
+      <span class="icon-sun">☀️</span>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-noise"></div>
+  <div class="hero-l">
+    <div class="hero-eyebrow han">
+      <div class="eyeline"></div>
+      <span class="eyetxt">UI/UX Architect &amp; Technical Lead · London</span>
+    </div>
+    <h1 class="hero-heading han">
+      SREEJIB<br><em class="italic">Das</em><br><span class="outline">2026</span>
+    </h1>
+    <div class="hero-roles han">
+      <span class="role-chip rc-dark">Angular Specialist</span>
+      <span class="role-chip rc-gold">AI / LLM Integrator</span>
+      <span class="role-chip rc-out">MFE Architect</span>
+      <span class="role-chip rc-out">Design Systems</span>
+      <span class="role-chip rc-out">Technical Lead</span>
+    </div>
+    <p class="hero-bio han">
+      <strong>11+ years</strong> delivering enterprise-grade digital products for global clients across <strong>Insurance, Banking, and Pension</strong>. Angular deep specialist. Micro front-end architect. The bridge between design intent and engineering excellence.
+    </p>
+    <div class="hero-ctas han">
+      <button class="cta-p" data-section="projects">View My Work</button>
+      <button class="cta-s" data-section="experience">Career Journey</button>
+    </div>
+    <div class="hero-stats han">
+      <div class="hstat"><div class="hstat-n">11<em>+</em></div><div class="hstat-l">Years Exp</div></div>
+      <div class="hstat"><div class="hstat-n">30<em>+</em></div><div class="hstat-l">Engineers Led</div></div>
+      <div class="hstat"><div class="hstat-n">50<em>+</em></div><div class="hstat-l">Components Built</div></div>
+      <div class="hstat"><div class="hstat-n">3</div><div class="hstat-l">AI Projects</div></div>
+    </div>
+  </div>
+  <div class="hero-r">
+    <div class="profile-frame">
+      <img src="assets/images/Sreejib_Das.png" alt="Sreejib Das" class="pf-photo">
+      <div class="pf-name">Sreejib Das</div>
+      <div class="pf-title">UI/UX Architect &amp; Tech Lead</div>
+      <div class="pf-loc"><div class="live"></div>London, United Kingdom</div>
+    </div>
+    <div class="info-grid">
+      <div class="ig"><div class="ig-l">Current</div><div class="ig-v">XPS Group · 2026</div></div>
+      <div class="ig"><div class="ig-l">Stack</div><div class="ig-v">Angular · MFE · AI</div></div>
+      <div class="ig"><div class="ig-l">Sectors</div><div class="ig-v">Insurance · Banking</div></div>
+      <div class="ig"><div class="ig-l">AI Cert</div><div class="ig-v">Vanderbilt 2025</div></div>
+    </div>
+    <div class="delivered-wrap">
+      <div class="delivered-lbl">Delivered For</div>
+      <div class="firms-row">
+        <span class="firm-pill"><img src="assets/logos/deloitte.svg" alt="">Deloitte</span>
+        <span class="firm-pill"><img src="assets/logos/ey.svg" alt="">EY</span>
+        <span class="firm-pill"><img src="assets/logos/cognizant.svg" alt="">Cognizant</span>
+        <span class="firm-pill"><img src="assets/logos/cisco.svg" alt="">Cisco</span>
+        <span class="firm-pill"><img src="assets/logos/hcl.svg" alt="">HCL</span>
+        <span class="firm-pill"><img src="assets/logos/xps.svg" alt="">XPS</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section id="about">
+  <div class="about-l reval from-left">
+    <div class="slbl">About</div>
+    <h2 class="about-h">Engineering That<br>Thinks Like <em>Design</em></h2>
+    <p class="about-body">A results-driven UI/UX Architect with <strong>11+ years</strong> of progressive experience building and leading enterprise-grade, AI-powered digital products for global clients. Recognized for combining <strong>deep front-end engineering expertise</strong> with a strong product design sensibility — bridging the gap between complex business requirements, UX design intent, and scalable technical execution.<br><br>Comfortable engaging at all levels — from whiteboard architecture sessions with CTOs to hands-on code reviews with developers. Currently based in <strong>London</strong>, serving clients across Insurance, Banking, and Pension sectors.</p>
+    <div class="big4-row">
+      <span class="b4">Deloitte</span>
+      <span class="b4">Ernst &amp; Young</span>
+      <span class="b4">Cognizant</span>
+      <span class="b4">HCL · Cisco</span>
+      <span class="b4">XPS Group</span>
+    </div>
+  </div>
+  <div class="about-r reval d1 from-right">
+    <div class="slbl">Core Strengths</div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pil-n">01</div>
+        <div><div class="pil-t">Micro Front-End Architecture</div><div class="pil-b">Architected 10+ MFE ecosystems using Webpack 5 Module Federation — enabling independent squad delivery and cutting release cycles by up to 40%.</div></div>
+      </div>
+      <div class="pillar">
+        <div class="pil-n">02</div>
+        <div><div class="pil-t">Enterprise Design Systems</div><div class="pil-b">Built 50+ component libraries adopted across multiple product squads — reducing new feature build time by 35% and delivering visual consistency at scale.</div></div>
+      </div>
+      <div class="pillar">
+        <div class="pil-n">03</div>
+        <div><div class="pil-t">AI / LLM Integration</div><div class="pil-b">Delivered 3 AI-powered products: GPT-4 portfolio recommendation engine, voice-enabled UI, and RAG-driven insurance interfaces for real enterprise workflows.</div></div>
+      </div>
+      <div class="pillar">
+        <div class="pil-n">04</div>
+        <div><div class="pil-t">Engineering Leadership</div><div class="pil-b">Led 30+ engineers across distributed global teams. Architecture governance, mentoring, code reviews, sprint ceremonies and delivery excellence.</div></div>
+      </div>
+    </div>
+    <div class="edu-sec">
+      <div class="slbl">Education</div>
+      <div class="edu-cards">
+        <div class="edu-c"><div class="edu-yr">2013–2015</div><div class="edu-d">MSc Computer Science</div><div class="edu-s">SICSR Pune · Software Engineering</div></div>
+        <div class="edu-c"><div class="edu-yr">2009–2012</div><div class="edu-d">BSc Computer Science</div><div class="edu-s">Brainware · Kolkata</div></div>
+      </div>
+      <div class="cert-items">
+        <div class="cert-i"><div class="cert-name">AI Agents &amp; Agentic AI — Vanderbilt University (2025)</div><div class="cert-s">LLM orchestration, RAG pipelines, multi-agent systems, OpenAI &amp; Anthropic APIs</div></div>
+        <div class="cert-i"><div class="cert-name">Intel &amp; DST Innovate for Digital India — Top 20 Nationally</div><div class="cert-s">Government-backed national digital innovation challenge</div></div>
+        <div class="cert-i"><div class="cert-name">Citrix Startup Accelerator Innovators Program</div><div class="cert-s">Selected from competitive cohort of technology entrepreneurs</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SKILLS ══ -->
+<section id="skills">
+  <div class="skills-top reval">
+    <h2 class="skills-h">Technical<br><em>Arsenal</em></h2>
+    <p class="skills-sub">A decade of deliberately chosen tools — from pixel-level design to cloud-ready MFE architecture and production AI.</p>
+  </div>
+  <div class="skills-layout reval" id="skillsEl">
+    <div>
+      <div class="sk-group-title">Front-End Engineering</div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">Angular v2–21 (Deep Specialist)</span><span class="skb-pct">99%</span></div><div class="skb-track"><div class="skb-fill" data-w="99%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">TypeScript</span><span class="skb-pct">97%</span></div><div class="skb-track"><div class="skb-fill" data-w="97%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">React.js / Next.js</span><span class="skb-pct">90%</span></div><div class="skb-track"><div class="skb-fill" data-w="90%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">RxJS / NgRx / Redux</span><span class="skb-pct">93%</span></div><div class="skb-track"><div class="skb-fill" data-w="93%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">SCSS / Tailwind / CSS3</span><span class="skb-pct">95%</span></div><div class="skb-track"><div class="skb-fill" data-w="95%"></div></div></div>
+      <div class="sk-group-title">Architecture &amp; Platforms</div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">Micro Front-Ends / Module Federation</span><span class="skb-pct">98%</span></div><div class="skb-track"><div class="skb-fill" data-w="98%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">Design Systems &amp; Tokens</span><span class="skb-pct">97%</span></div><div class="skb-track"><div class="skb-fill" data-w="97%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">REST / GraphQL / WebSockets</span><span class="skb-pct">88%</span></div><div class="skb-track"><div class="skb-fill" data-w="88%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">Salesforce Lightning / LWC</span><span class="skb-pct">82%</span></div><div class="skb-track"><div class="skb-fill" data-w="82%"></div></div></div>
+    </div>
+    <div>
+      <div class="sk-group-title">AI &amp; Emerging Technology</div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">LLM Integration (GPT-4, Claude, OpenAI)</span><span class="skb-pct">90%</span></div><div class="skb-track"><div class="skb-fill" data-w="90%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">Agentic AI / RAG-driven UX</span><span class="skb-pct">85%</span></div><div class="skb-track"><div class="skb-fill" data-w="85%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">Prompt Engineering</span><span class="skb-pct">88%</span></div><div class="skb-track"><div class="skb-fill" data-w="88%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">Voice-enabled UI</span><span class="skb-pct">80%</span></div><div class="skb-track"><div class="skb-fill" data-w="80%"></div></div></div>
+      <div class="sk-group-title">UX / DevOps / Mobile</div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">Figma / WCAG 2.1 AA/AAA</span><span class="skb-pct">93%</span></div><div class="skb-track"><div class="skb-fill" data-w="93%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">CI/CD / GitHub Actions / Azure DevOps</span><span class="skb-pct">85%</span></div><div class="skb-track"><div class="skb-fill" data-w="85%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">Node.js / Express / MEAN Stack</span><span class="skb-pct">82%</span></div><div class="skb-track"><div class="skb-fill" data-w="82%"></div></div></div>
+      <div class="skb"><div class="skb-head"><span class="skb-name">Ionic / React Native / Flutter</span><span class="skb-pct">80%</span></div><div class="skb-track"><div class="skb-fill" data-w="80%"></div></div></div>
+    </div>
+  </div>
+  <div class="tech-band reval">
+    <div class="tb-lbl">Full Stack</div>
+    <div class="tb-wrap">
+      <span class="tb-tag tt-a">Angular v2–21</span><span class="tb-tag tt-a">TypeScript</span><span class="tb-tag tt-a">RxJS</span><span class="tb-tag tt-a">NgRx</span><span class="tb-tag tt-a">MFE / Webpack 5</span>
+      <span class="tb-tag tt-b">React.js</span><span class="tb-tag tt-b">Next.js</span><span class="tb-tag tt-b">Node.js</span><span class="tb-tag tt-b">Redux</span><span class="tb-tag tt-b">Vue.js</span>
+      <span class="tb-tag tt-a">GPT-4</span><span class="tb-tag tt-a">Claude API</span><span class="tb-tag tt-a">RAG Pipelines</span><span class="tb-tag tt-a">Agentic AI</span><span class="tb-tag tt-a">Lovable</span>
+      <span class="tb-tag tt-c">HTML5</span><span class="tb-tag tt-c">CSS3</span><span class="tb-tag tt-c">SCSS</span><span class="tb-tag tt-c">Tailwind</span><span class="tb-tag tt-c">Figma</span><span class="tb-tag tt-c">WCAG 2.1</span>
+      <span class="tb-tag tt-c">Salesforce LWC</span><span class="tb-tag tt-c">D3.js</span><span class="tb-tag tt-c">Ionic</span><span class="tb-tag tt-c">Docker</span><span class="tb-tag tt-c">GitHub Actions</span><span class="tb-tag tt-c">Jest</span><span class="tb-tag tt-c">Cypress</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROJECTS ══ -->
+<section id="projects">
+  <div class="proj-top reval">
+    <div>
+      <div class="slbl">Selected Work</div>
+      <h2 class="proj-h">Work That<br><em>Moved</em> the Needle</h2>
+    </div>
+    <div class="proj-count">08</div>
+  </div>
+  <div class="proj-grid reval">
+    <div class="pcard hero-card reval scale-in">
+      <div class="pc-top-bar"></div>
+      <div class="pc-yr">2022–2026</div>
+      <div>
+        <div class="pc-co">Cognizant · US Banking Client</div>
+        <div class="pc-title">AI-Powered Portfolio Recommendation Engine</div>
+        <div class="pc-wins">
+          <span class="pc-win">Standout Innovation — Client Recognised</span>
+          <span class="pc-win">Sub-second live data</span>
+          <span class="pc-win">Voice + AI in production</span>
+        </div>
+      </div>
+      <div>
+        <p class="pc-desc">Built an AI portfolio recommendation UI using Angular 19 and OpenAI API, helping users select stocks, bonds, and securities based on risk appetite through real-time AI-generated insights. Integrated live market feeds via WebSockets and RxJS with sub-second UI updates. Voice-enabled portfolio search via Web Speech API for hands-free stock queries.</p>
+        <div class="pc-tags"><span class="pc-tag">Angular 19</span><span class="pc-tag">OpenAI API</span><span class="pc-tag">WebSockets</span><span class="pc-tag">RxJS</span><span class="pc-tag">Web Speech API</span></div>
+      </div>
+    </div>
+    <div class="pcard reval d1">
+      <div class="pc-top-bar"></div><div class="pc-yr">2022–2026</div>
+      <div class="pc-co">Cognizant · US Banking</div>
+      <div class="pc-title">6-Module MFE Banking Ecosystem</div>
+      <p class="pc-desc">Architected 6+ Angular 19 MFE modules with Webpack 5 Module Federation enabling independent squad delivery. Full CI/CD pipeline via GitHub Actions and Azure DevOps.</p>
+      <div class="pc-wins"><span class="pc-win">40% faster releases</span><span class="pc-win">3 squads independent</span></div>
+      <div class="pc-tags"><span class="pc-tag">Webpack 5</span><span class="pc-tag">Module Federation</span><span class="pc-tag">Angular 19</span></div>
+    </div>
+    <div class="pcard reval d2">
+      <div class="pc-top-bar"></div><div class="pc-yr">2022–2026</div>
+      <div class="pc-co">Cognizant · US Banking</div>
+      <div class="pc-title">50+ Component Enterprise Design System</div>
+      <p class="pc-desc">Governed an Angular design system: data tables, charting, risk indicators, portfolio cards. Adopted across 3 product squads, cutting new feature build time by 35%.</p>
+      <div class="pc-wins"><span class="pc-win">35% faster builds</span><span class="pc-win">3 squads adopted</span></div>
+      <div class="pc-tags"><span class="pc-tag">Angular</span><span class="pc-tag">Design Tokens</span><span class="pc-tag">Figma</span></div>
+    </div>
+    <div class="pcard reval d1">
+      <div class="pc-top-bar"></div><div class="pc-yr">2019–2021</div>
+      <div class="pc-co">Ernst &amp; Young · Insurance Client</div>
+      <div class="pc-title">Zero-Downtime Insurance Portal Modernisation</div>
+      <p class="pc-desc">14-month zero-downtime AngularJS → Angular 11 migration. 45% page-load improvement via AOT, lazy loading, On Push change detection. Full WCAG 2.1 AA compliance.</p>
+      <div class="pc-wins"><span class="pc-win">Zero production downtime</span><span class="pc-win">45% perf gain</span></div>
+      <div class="pc-tags"><span class="pc-tag">Angular 11</span><span class="pc-tag">NgRx</span><span class="pc-tag">WCAG 2.1</span></div>
+    </div>
+    <div class="pcard reval d2">
+      <div class="pc-top-bar"></div><div class="pc-yr">2019</div>
+      <div class="pc-co">Deloitte · Banking Client</div>
+      <div class="pc-title">Banking Digital Onboarding + Salesforce LWC</div>
+      <p class="pc-desc">Secure Angular apps for KYC, identity verification, and product selection. Salesforce LWC for agent case management. Migrated 3 legacy JSP/AngularJS modules to modern Angular.</p>
+      <div class="pc-wins"><span class="pc-win">KYC completion improved</span><span class="pc-win">3 modules modernised</span></div>
+      <div class="pc-tags"><span class="pc-tag">Angular</span><span class="pc-tag">Salesforce LWC</span><span class="pc-tag">KYC</span></div>
+    </div>
+    <div class="pcard reval d3">
+      <div class="pc-top-bar"></div><div class="pc-yr">2026–Now</div>
+      <div class="pc-co">XPS Group · Data &amp; AI Team</div>
+      <div class="pc-title">AI-Driven Insurance Interface Architecture</div>
+      <p class="pc-desc">Leading UI/UX architecture for AI-driven insurance platforms. Turning actuarial data and risk models into clean interfaces. AI pre-sales prototyping with Lovable, Copilot, and Claude.</p>
+      <div class="pc-wins"><span class="pc-win">Current · London</span><span class="pc-win">AI prototyping</span></div>
+      <div class="pc-tags"><span class="pc-tag">AI/LLM</span><span class="pc-tag">Lovable</span><span class="pc-tag">Claude</span></div>
+    </div>
+    <div class="pcard reval d1">
+      <div class="pc-top-bar"></div><div class="pc-yr">2018–2019</div>
+      <div class="pc-co">HCL · Cisco Systems</div>
+      <div class="pc-title">React Library + Cisco Network Ops Dashboards</div>
+      <p class="pc-desc">React + Node.js network operations dashboards used by hundreds of Cisco engineers daily. Reusable component library with D3.js charts and virtualized tables adopted by 4 internal teams.</p>
+      <div class="pc-wins"><span class="pc-win">4 teams adopted</span><span class="pc-win">100s of daily users</span></div>
+      <div class="pc-tags"><span class="pc-tag">React</span><span class="pc-tag">Node.js</span><span class="pc-tag">D3.js</span></div>
+    </div>
+    <div class="pcard reval d2">
+      <div class="pc-top-bar"></div><div class="pc-yr">2016–2018</div>
+      <div class="pc-co">Photon Infotech · Enterprise Clients</div>
+      <div class="pc-title">Offline-First Hybrid Mobile Applications</div>
+      <p class="pc-desc">Hybrid iOS/Android enterprise apps with Angular + Ionic + Cordova. Offline-first architectures with seamless sync and sub-2-second load times across full device range.</p>
+      <div class="pc-wins"><span class="pc-win">Sub-2s load times</span><span class="pc-win">Full offline support</span></div>
+      <div class="pc-tags"><span class="pc-tag">Ionic</span><span class="pc-tag">Cordova</span><span class="pc-tag">PWA</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ EXPERIENCE ══ -->
+<section id="experience">
+  <div class="exp-top reval">
+    <div>
+      <div class="slbl">Career</div>
+      <h2 class="exp-h">11 Years.<br>6 Companies.<br><em>Zero Downtime.</em></h2>
+    </div>
+    <div class="exp-sub">Dec 2014 → Present<br>Insurance · Banking · Pension<br>Big 4 · Enterprise · AI</div>
+  </div>
+  <div class="tl reval">
+    <div class="tl-rail"></div>
+    <div class="tli reval"><div class="tld curr"></div><div class="tl-inner">
+      <div class="tl-lft"><div class="tl-date">Mar 2026 – Present</div><div class="tl-co"><img src="assets/logos/xps.svg" alt="XPS">XPS Group</div></div>
+      <div class="tl-rgt"><div class="tl-role">UI/UX Architect &amp; Front-End Consultant · London, UK</div><p class="tl-desc">Leading UI/UX architecture for AI-driven insurance platforms within the Data &amp; AI team. Working alongside data scientists and actuaries. Setting front-end engineering standards — WCAG 2.1 AA, TypeScript, architecture governance. Rapidly building AI-powered pre-sales prototypes using Lovable, Copilot, and Claude. Technical bridge between UX, engineering, and product.</p><div class="tl-tags"><span class="tl-tag hl">Current Role</span><span class="tl-tag hl">AI Prototyping</span><span class="tl-tag">Insurance</span><span class="tl-tag">WCAG 2.1 AA</span><span class="tl-tag">Lovable · Claude</span></div></div>
+    </div></div>
+    <div class="tli reval d1"><div class="tld"></div><div class="tl-inner">
+      <div class="tl-lft"><div class="tl-date">Jan 2022 – Mar 2026</div><div class="tl-co"><img src="assets/logos/cognizant.svg" alt="Cognizant">Cognizant</div></div>
+      <div class="tl-rgt"><div class="tl-role">Senior UI/UX Architect &amp; Front-End Lead · US Clients</div><p class="tl-desc">Architected 6+ Angular 19 MFE modules — 40% faster release cycles. Built AI portfolio recommendation engine (OpenAI), voice-enabled search (Web Speech API), real-time WebSocket market feeds. Led 6 engineers. Governed 50+ component design system cutting build time by 35%.</p><div class="tl-tags"><span class="tl-tag hl">40% faster releases</span><span class="tl-tag hl">AI Portfolio Engine</span><span class="tl-tag">Angular 19</span><span class="tl-tag">MFE</span><span class="tl-tag">OpenAI</span></div></div>
+    </div></div>
+    <div class="tli reval d2"><div class="tld"></div><div class="tl-inner">
+      <div class="tl-lft"><div class="tl-date">Sep 2019 – Dec 2021</div><div class="tl-co"><img src="assets/logos/ey.svg" alt="EY">Ernst &amp; Young</div></div>
+      <div class="tl-rgt"><div class="tl-role">Senior UI/UX Consultant &amp; Modernisation Lead · Bangalore</div><p class="tl-desc">14-month zero-downtime AngularJS → Angular 11 migration for a major insurance portal. 45% page-load improvement. Built 30+ component framework for 10-person team. WCAG 2.1 AA compliance across all components.</p><div class="tl-tags"><span class="tl-tag hl">Zero-downtime</span><span class="tl-tag hl">45% perf gain</span><span class="tl-tag">Angular 11</span><span class="tl-tag">NgRx</span></div></div>
+    </div></div>
+    <div class="tli reval d3"><div class="tld"></div><div class="tl-inner">
+      <div class="tl-lft"><div class="tl-date">Jan 2019 – Sep 2019</div><div class="tl-co"><img src="assets/logos/deloitte.svg" alt="Deloitte">Deloitte</div></div>
+      <div class="tl-rgt"><div class="tl-role">UI Consultant – Front-End &amp; Salesforce Lightning</div><p class="tl-desc">Angular banking onboarding apps — KYC, identity verification, product selection. Salesforce LWC for agent-facing tools. Migrated 3 legacy JSP/AngularJS modules to modern Angular.</p><div class="tl-tags"><span class="tl-tag">Banking</span><span class="tl-tag">Salesforce LWC</span><span class="tl-tag">Angular</span><span class="tl-tag">Big 4</span></div></div>
+    </div></div>
+    <div class="tli reval d1"><div class="tld"></div><div class="tl-inner">
+      <div class="tl-lft"><div class="tl-date">May 2018 – Jan 2019</div><div class="tl-co"><img src="assets/logos/hcl.svg" alt="HCL">HCL · Cisco</div></div>
+      <div class="tl-rgt"><div class="tl-role">Lead Engineer – Embedded at Cisco Systems</div><p class="tl-desc">React + Node.js network operations dashboards used daily by hundreds of Cisco engineers globally. React component library adopted across 4 internal Cisco teams. D3.js charts and virtualized tables.</p><div class="tl-tags"><span class="tl-tag">React</span><span class="tl-tag">Node.js</span><span class="tl-tag">D3.js</span><span class="tl-tag">4 Teams Adopted</span></div></div>
+    </div></div>
+    <div class="tli reval d2"><div class="tld"></div><div class="tl-inner">
+      <div class="tl-lft"><div class="tl-date">Jul 2016 – May 2018</div><div class="tl-co"><img src="assets/logos/photon.svg" alt="Photon">Photon Infotech</div></div>
+      <div class="tl-rgt"><div class="tl-role">Software Engineer – Hybrid Mobile &amp; JavaScript</div><p class="tl-desc">Hybrid iOS/Android enterprise apps with Angular + Ionic + Cordova. Offline-first architectures. Sub-2-second load times across full device range.</p><div class="tl-tags"><span class="tl-tag">Ionic</span><span class="tl-tag">Cordova</span><span class="tl-tag">Offline-First</span><span class="tl-tag">PWA</span></div></div>
+    </div></div>
+    <div class="tli reval d3"><div class="tld"></div><div class="tl-inner">
+      <div class="tl-lft"><div class="tl-date">Dec 2014 – Jul 2016</div><div class="tl-co"><img src="assets/logos/gingermind.svg" alt="Gingermind">Gingermind Tech</div></div>
+      <div class="tl-rgt"><div class="tl-role">Software Engineer – Full-Stack &amp; Android · Startup</div><p class="tl-desc">Early-hire at a B2B startup. Full ownership of AngularJS web products, PHP/MySQL backends, and Android apps from wireframe to production. Significant autonomy building the company's full technical foundation.</p><div class="tl-tags"><span class="tl-tag">AngularJS</span><span class="tl-tag">PHP · MySQL</span><span class="tl-tag">Android</span><span class="tl-tag">Startup</span></div></div>
+    </div></div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact">
+  <div class="contact-l reval from-left">
+    <div class="slbl">Contact</div>
+    <h2 class="contact-h">LET'S<br>BUILD<br><span class="ghost">SOMETHING</span></h2>
+    <p class="contact-p">Open to senior UI/UX architecture, technical lead, and front-end consulting roles. Based in London — available globally for remote and hybrid opportunities.</p>
+    <div class="clinks">
+      <div class="clink"><div class="clink-ico cico-g"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="#C8973F" stroke-width="1.4" stroke-linecap="round"><rect x="1" y="3" width="13" height="10" rx="1.5"/><path d="M1 5l6.5 4.5L14 5"/></svg></div><div><div class="clink-lbl">Email</div><div class="clink-val">sreejibdas1992@gmail.com</div></div><div class="clink-arr">↗</div></div>
+      <div class="clink"><div class="clink-ico cico-t"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="#24A090" stroke-width="1.4" stroke-linecap="round"><rect x="1" y="1" width="13" height="13" rx="2"/><path d="M5 6v6M5 4.3v.4M10 6v6M10 6c0-1.5-1-2-2.5-1.5"/></svg></div><div><div class="clink-lbl">LinkedIn</div><div class="clink-val">linkedin.com/in/sreejibdas</div></div><div class="clink-arr">↗</div></div>
+      <div class="clink"><div class="clink-ico cico-n"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.4" stroke-linecap="round"><circle cx="7.5" cy="7.5" r="6"/><path d="M7.5 4v4l2 2"/></svg></div><div><div class="clink-lbl">Location</div><div class="clink-val">London, United Kingdom</div></div><div class="clink-arr">→</div></div>
+      <div class="clink"><div class="clink-ico cico-n"><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.4" stroke-linecap="round"><path d="M2 3h2.5l1 3-1.5 1a9 9 0 004 4l1-1.5 3 1V13c-6.5.5-11-4.5-9.5-10z"/></svg></div><div><div class="clink-lbl">Phone</div><div class="clink-val">+44 7900 470948 <span style="opacity:.55;font-size:10px">UK</span></div><div class="clink-val" style="margin-top:2px">+91 9886 638555 <span style="opacity:.55;font-size:10px">India</span></div></div><div class="clink-arr">→</div></div>
+    </div>
+  </div>
+  <div class="contact-r reval d1 from-right">
+    <h2 class="form-h">Send a Message</h2>
+    <div class="fg"><label class="flbl" for="inp-name">Your Name</label><input type="text" id="inp-name" class="finp" placeholder="Jane Smith"></div>
+    <div class="fg"><label class="flbl" for="inp-email">Email Address</label><input type="email" id="inp-email" class="finp" placeholder="jane@company.com"></div>
+    <div class="fg"><label class="flbl" for="inp-subject">Subject</label><input type="text" id="inp-subject" class="finp" placeholder="Project / Role / Collaboration"></div>
+    <div class="fg"><label class="flbl" for="inp-message">Message</label><textarea id="inp-message" class="finp" placeholder="Tell me about the opportunity or project..."></textarea></div>
+    <button class="fsend">Send Message →</button>
+    <div class="avail"><div class="live"></div><div class="avail-txt">Open to opportunities — typically responds within 24 hours</div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="ft-logo">Sreejib<span>.</span></div>
+  <div class="ft-copy">Sreejib Das · UI/UX Architect &amp; Technical Lead · London · © 2026</div>
+  <div class="ft-copy">Angular · React · TypeScript · AI/LLM · MFE</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
